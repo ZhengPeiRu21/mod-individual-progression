@@ -15,20 +15,21 @@
  * with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-#include "InstanceScript.h"
-#include "ScriptMgr.h"
-#include "ScriptedCreature.h"
-#include "GameObjectAI.h"
-#include "TemporarySummon.h"
-#include "Cell.h"
-#include "CellImpl.h"
-#include "GridNotifiers.h"
-#include "GridNotifiersImpl.h"
-#include "ObjectDefines.h"
-#include "ObjectMgr.h"
 #include "molten_core.h"
 
+#include "Cell.h"
+#include "CellImpl.h"
+#include "GameObjectAI.h"
+#include "GridNotifiers.h"
+#include "GridNotifiersImpl.h"
+#include "InstanceScript.h"
+#include "ObjectDefines.h"
+#include "ObjectMgr.h"
 #include "ProgressionSystem.h"
+#include "ScriptedCreature.h"
+#include "ScriptMgr.h"
+#include "SpellHistory.h"
+#include "TemporarySummon.h"
 
 MinionData const minionData[] =
         {
@@ -513,10 +514,10 @@ public:
             instance->DoAction(ACTION_CHECK_RUNES);
         }
 
-        if (uint32 cooldown = player->GetSpellCooldownDelay(SPELL_AQUAL_QUINTESSENCE))
+        if (uint32 cooldown = player->GetSpellHistory()->GetRemainingCooldown(SPELL_AQUAL_QUINTESSENCE))
         {
             int32 cooldownredux = sConfigMgr->GetOption<int>("IndividualProgression.MoltenCore.AqualEssenceCooldownReduction", 0);
-            player->ModifySpellCooldown(SPELL_AQUAL_QUINTESSENCE, -(cooldownredux * MINUTE * IN_MILLISECONDS));
+            player->GetSpellHistory()->ModifyCooldown(SPELL_AQUAL_QUINTESSENCE, -(cooldownredux * MINUTE * IN_MILLISECONDS));
         }
 
         return true;
