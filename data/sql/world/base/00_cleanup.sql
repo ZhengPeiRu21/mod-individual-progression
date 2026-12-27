@@ -28,6 +28,15 @@ DELETE FROM `creature` WHERE `guid` = 88156 AND `id` IN (20278); -- Vixton Pinch
 
 /* the following edits are temporary */
 
+-- vanilla_creatures.sql was editing several creatures in the wotlk version of naxxramas and icc, this reverts those changes
+UPDATE `creature_template` SET `minlevel` = 80, `maxlevel` = 80, `speed_run` = 1.28968, `detection_range` = 20.0, `DamageModifier` = 23.8, `HealthModifier` = 50.0 WHERE `entry` = 10404; /*  Pustulating Horror  */
+UPDATE `creature_template` SET `minlevel` = 83, `maxlevel` = 83, `DamageModifier` = 35.0, `HealthModifier` = 60.0, `ArmorModifier` = 1.0, `BaseAttackTime` = 2000, `RangeAttackTime` = 2000 WHERE `entry` = 15929; /*  Stalagg  */
+UPDATE `creature_template` SET `minlevel` = 83, `maxlevel` = 83, `DamageModifier` = 35.0, `HealthModifier` = 60.0, `ArmorModifier` = 1.0, `BaseAttackTime` = 2000, `RangeAttackTime` = 2000 WHERE `entry` = 15930; /*  Feugen  */
+UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `speed_walk` = 0.8, `DamageModifier` = 2.0, `HealthModifier` = 2.0, `RangeAttackTime` = 2000 WHERE `entry` = 16390; /*  Deathchill Servant  */
+UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `DamageModifier` = 7.5, `HealthModifier` = 16.0, `RangeAttackTime` = 2000, `unit_class` = 1 WHERE `entry` = 16505; /*  Naxxramas Follower  */
+UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `DamageModifier` = 7.5, `HealthModifier` = 8.0, `RangeAttackTime` = 2000 WHERE `entry` = 16506; /*  Naxxramas Worshipper  */
+UPDATE `creature_template` SET `minlevel` = 80, `maxlevel` = 80, `speed_walk` = 0.83333, `DamageModifier` = 1.0, `HealthModifier` = 1.0, `RangeAttackTime` = 2000 WHERE `entry` = 16698; /*  Corpse Scarab  */
+
 -- remove pvp progression requirements to show pvp gear. added rank requirements back
 DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 23 AND `ConditionTypeOrReference` = 8 AND `Comment` = "Vanilla PvP Ranked Gear (IPP)";
 
