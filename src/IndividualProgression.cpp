@@ -807,6 +807,7 @@ void IndividualProgression::checkIPProgression(Player* killer)
         { HALION_KILL,        PROGRESSION_WOTLK_TIER_5   },
         { LICH_KING_KILL,     PROGRESSION_WOTLK_TIER_4   },
         { ANUB_ARAK_KILL,     PROGRESSION_WOTLK_TIER_3   },
+        { YOGG_SARON_KILL,    PROGRESSION_WOTLK_TIER_2   },
         { KEL_THUZAD_KILL,    PROGRESSION_WOTLK_TIER_1   },
         { KIL_JAEDEN_KILL,    PROGRESSION_TBC_TIER_5     },
 //      { ZUL_JIN_KILL,       PROGRESSION_TBC_TIER_4     },
