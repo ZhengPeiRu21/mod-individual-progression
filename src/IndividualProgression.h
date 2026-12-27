@@ -130,6 +130,7 @@ enum ProgressionAchievements
     KAEL_THAS_KILL       = 696,
     ILLIDAN_KILL         = 697,
     KIL_JAEDEN_KILL      = 698,
+    YOGG_SARON_KILL      = 2893,
     ANUB_ARAK_KILL       = 3916,
     LICH_KING_KILL       = 4597,
     HALION_KILL          = 4815
