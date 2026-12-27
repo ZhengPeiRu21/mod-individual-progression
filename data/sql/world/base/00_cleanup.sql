@@ -36,7 +36,3 @@ UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `speed_walk` = 
 UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `DamageModifier` = 7.5, `HealthModifier` = 16.0, `RangeAttackTime` = 2000, `unit_class` = 1 WHERE `entry` = 16505; /*  Naxxramas Follower  */
 UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `DamageModifier` = 7.5, `HealthModifier` = 8.0, `RangeAttackTime` = 2000 WHERE `entry` = 16506; /*  Naxxramas Worshipper  */
 UPDATE `creature_template` SET `minlevel` = 80, `maxlevel` = 80, `speed_walk` = 0.83333, `DamageModifier` = 1.0, `HealthModifier` = 1.0, `RangeAttackTime` = 2000 WHERE `entry` = 16698; /*  Corpse Scarab  */
-
-UPDATE `creature_template` SET `CreatureImmunitiesId` = -286 WHERE `entry` IN (16028);
-UPDATE `creature_template` SET `CreatureImmunitiesId` = -93  WHERE `entry` IN (23561, 23562, 23563, 25463, 25465, 28357, 28658, 28890, 28919, 29112, 29113, 31099);
-UPDATE `creature_template` SET `CreatureImmunitiesId` =  0   WHERE `entry` IN (16082, 16137, 16286, 16363, 16385, 16400, 16419, 20350, 20423, 23876, 28619);
