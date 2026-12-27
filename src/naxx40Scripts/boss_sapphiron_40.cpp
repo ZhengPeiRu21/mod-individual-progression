@@ -439,7 +439,10 @@ class spell_sapphiron_frost_explosion : public SpellScript
 
         auto* ai = CAST_AI(boss_sapphiron_40::boss_sapphiron_40AI, creature->AI());
         if (!ai)
+        {
+            FilterTargetsOutOfSight(caster, targets);
             return;
+        }
 
         std::list<WorldObject*> tmplist;
         for (WorldObject* target : targets)
@@ -449,6 +452,20 @@ class spell_sapphiron_frost_explosion : public SpellScript
         }
 
         targets.swap(tmplist);
+    }
+
+    void FilterTargetsOutOfSight(Unit* caster, std::list<WorldObject*>& targets)
+    {
+        float x, y, z;
+        GetExplTargetDest()->GetPosition(x, y, z);
+        targets.remove_if([caster, x, y, z](WorldObject* target) -> bool
+        {
+            Unit* unit = target->ToUnit();
+            if (unit && unit->HasUnitState(UNIT_STATE_MELEE_ATTACKING) && unit->IsWithinMeleeRange(caster))
+                return false;
+
+            return !target->IsWithinLOS(x, y, z, VMAP::ModelIgnoreFlags::M2);
+        });
     }
 
     void Register() override

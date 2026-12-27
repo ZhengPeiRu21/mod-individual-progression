@@ -314,7 +314,22 @@ class spell_four_horsemen_mark_aura : public AuraScript
 
             int32 damage;
 
-            if (sIndividualProgression->doableNaxx40Bosses_4H)
+            if (caster->GetMap()->GetDifficulty() != RAID_DIFFICULTY_10MAN_HEROIC)
+            {
+                switch (GetStackAmount())
+                {
+                    case 1: damage =     0; break;
+                    case 2: damage =   500; break;
+                    case 3: damage =  1500; break;
+                    case 4: damage =  4000; break;
+                    case 5: damage = 12500; break;
+                    case 6: damage = 20000; break;
+                    default:
+                        damage = 20000 + 1000 * (GetStackAmount() - 7);
+                        break;
+                }
+            }
+            else if (sIndividualProgression->doableNaxx40Bosses_4H)
             {
                 switch (GetStackAmount())
                 {
