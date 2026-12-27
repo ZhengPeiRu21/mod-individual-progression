@@ -15218,7 +15218,7 @@ UPDATE `creature_template` SET `detection_range` = 18.0, `DamageModifier` = 1.0 
 UPDATE `creature_template` SET `detection_range` = 18.0, `DamageModifier` = 1.0 WHERE `entry` = 10403;
 
 /*  Pustulating Horror  */
-UPDATE `creature_template` SET `minlevel` = 1, `maxlevel` = 1, `speed_run` = 1.14286, `detection_range` = 18.0, `DamageModifier` = 1.0, `HealthModifier` = 1.0 WHERE `entry` = 10404;
+UPDATE `creature_template` SET `minlevel` = 80, `maxlevel` = 80, `speed_run` = 1.28968, `detection_range` = 20.0, `DamageModifier` = 23.8, `HealthModifier` = 50.0 WHERE `entry` = 10404;
 
 /*  Plague Ghoul  */
 UPDATE `creature_template` SET `speed_walk` = 0.777776, `DamageModifier` = 4.777778 WHERE `entry` = 10405;
@@ -22811,10 +22811,10 @@ UPDATE `creature_template` SET `minlevel` = 63, `maxlevel` = 63, `speed_walk` = 
 UPDATE `creature_template` SET `DamageModifier` = 0.05 WHERE `entry` = 15925;
 
 /*  Stalagg  */
-UPDATE `creature_template` SET `minlevel` = 63, `maxlevel` = 63, `DamageModifier` = 43.880000, `HealthModifier` = 150.0, `ArmorModifier` = 1.3, `BaseAttackTime` = 2500, `RangeAttackTime` = 3700 WHERE `entry` = 15929;
+UPDATE `creature_template` SET `minlevel` = 83, `maxlevel` = 83, `DamageModifier` = 35.0, `HealthModifier` = 60.0, `ArmorModifier` = 1.0, `BaseAttackTime` = 2000, `RangeAttackTime` = 2000 WHERE `entry` = 15929;
 
 /*  Feugen  */
-UPDATE `creature_template` SET `minlevel` = 63, `maxlevel` = 63, `DamageModifier` = 45, `HealthModifier` = 150.0, `ArmorModifier` = 1.3, `BaseAttackTime` = 2500, `RangeAttackTime` = 3700 WHERE `entry` = 15930;
+UPDATE `creature_template` SET `minlevel` = 83, `maxlevel` = 83, `DamageModifier` = 35.0, `HealthModifier` = 60.0, `ArmorModifier` = 1.0, `BaseAttackTime` = 2000, `RangeAttackTime` = 2000 WHERE `entry` = 15930;
 
 /*  Poison Cloud  */
 UPDATE `creature_template` SET `DamageModifier` = 1.05, `ArmorModifier` = 1.1 WHERE `entry` = 15933;
@@ -23348,7 +23348,7 @@ UPDATE `creature_template` SET `speed_run` = 0.992063, `DamageModifier` = 1.3 WH
 UPDATE `creature_template` SET `rank` = 3, `DamageModifier` = 41.5, `RangeAttackTime` = 1650, `unit_class` = 1 WHERE `entry` = 16387;
 
 /*  Deathchill Servant  */
-UPDATE `creature_template` SET `minlevel` = 61, `maxlevel` = 61, `speed_walk` = 0.888888, `DamageModifier` = 24.0, `HealthModifier` = 3.0, `RangeAttackTime` = 1265 WHERE `entry` = 16390;
+UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `speed_walk` = 0.8, `DamageModifier` = 2.0, `HealthModifier` = 2.0, `RangeAttackTime` = 2000 WHERE `entry` = 16390;
 
 /*  Captain Armando Ossex  */
 UPDATE `creature_template` SET `DamageModifier` = 3.65, `ArmorModifier` = 2.4 WHERE `entry` = 16392;
@@ -23477,10 +23477,10 @@ UPDATE `creature_template` SET `DamageModifier` = 5.95, `RangeAttackTime` = 1500
 UPDATE `creature_template` SET `DamageModifier` = 0.15, `RangeAttackTime` = 1900, `unit_class` = 2 WHERE `entry` = 16495;
 
 /*  Naxxramas Follower  */
-UPDATE `creature_template` SET `minlevel` = 61, `maxlevel` = 61, `DamageModifier` = 50.0, `HealthModifier` = 45.0, `RangeAttackTime` = 1265, `unit_class` = 8 WHERE `entry` = 16505;
+UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `DamageModifier` = 7.5, `HealthModifier` = 16.0, `RangeAttackTime` = 2000, `unit_class` = 1 WHERE `entry` = 16505;
 
 /*  Naxxramas Worshipper  */
-UPDATE `creature_template` SET `minlevel` = 61, `maxlevel` = 61, `DamageModifier` = 35.0, `HealthModifier` = 40.0, `RangeAttackTime` = 1265 WHERE `entry` = 16506;
+UPDATE `creature_template` SET `minlevel` = 81, `maxlevel` = 81, `DamageModifier` = 7.5, `HealthModifier` = 8.0, `RangeAttackTime` = 2000 WHERE `entry` = 16506;
 
 /*  Argent Horse  */
 UPDATE `creature_template` SET `minlevel` = 1, `maxlevel` = 1, `DamageModifier` = 1.3 WHERE `entry` = 16508;
@@ -23531,7 +23531,7 @@ UPDATE `creature_template` SET `speed_walk` = 1.0, `DamageModifier` = 1.3 WHERE 
 UPDATE `creature_template` SET `detection_range` = 18.0, `DamageModifier` = 1.0 WHERE `entry` = 16609;
 
 /*  Corpse Scarab  */
-UPDATE `creature_template` SET `minlevel` = 60, `maxlevel` = 60, `speed_walk` = 0.833332, `DamageModifier` = 5, `HealthModifier` = 2.0, `RangeAttackTime` = 1265 WHERE `entry` = 16698;
+UPDATE `creature_template` SET `minlevel` = 80, `maxlevel` = 80, `speed_walk` = 0.83333, `DamageModifier` = 1.0, `HealthModifier` = 1.0, `RangeAttackTime` = 2000 WHERE `entry` = 16698;
 
 /*  Spirit of Summer  */
 UPDATE `creature_template` SET `DamageModifier` = 1.3 WHERE `entry` = 16701;
